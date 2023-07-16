@@ -9,3 +9,4 @@
 [2001][#{origin} not defined] -> The origin on the FEA can not be found in the stations' table
 
 ### [3xxx] (Danger Alerts)
+[3001] [Unknown Registration received #{rego}] -> A FEA was received for an aircraft registration not defined in Agora
