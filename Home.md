@@ -3,7 +3,7 @@
 ## System Alerts
 [.ID.][Content]
 ### [1xxx] (Success Alerts)
-[1001][Nothing to report, all quiet] -> Can be used to fill an empty table
+[1001][System Alerts Log Reset] -> All previous records in the system alert table are removed and we're starting with a blank log
 
 ### [2xxx] (Warning Alerts)
 [2001][#{origin} not defined] -> The origin on the FEA can not be found in the stations' table
